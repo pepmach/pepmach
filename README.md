@@ -28,12 +28,3 @@ Maintainer (`@kirodotdev`). Working on harness engineering and multi-channel age
     <img alt="pepmach github contribution grid snake animation" src="https://raw.githubusercontent.com/pepmach/pepmach/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </p>
-
-<details>
-  <summary>▶ click for a secret</summary>
-  <br />
-  <blockquote>
-    🥤 you found the pepsi machine. it is out of pepsi. it is full of agents.<br /><br />
-    <code>$ echo "sleep is a feature, not a bug"</code>
-  </blockquote>
-</details>
