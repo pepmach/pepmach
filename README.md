@@ -14,8 +14,9 @@
 
 ---
 
-### 🤖 [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)
-Maintainer (`@kirodotdev`). Working on harness engineering and multi-channel agent orchestration.
+### 🤖 [@kirodotdev](https://github.com/kirodotdev)
+Currently full-time on **Kiro CLI** & maintainer of [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew). Working on harness engineering and multi-channel agent orchestration.
+
 
 *Also hacking on a private long-horizon agent harness from scratch (control loop, sandboxed runtime, session-scoped KV cache).*
 
